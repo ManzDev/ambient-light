@@ -1,0 +1,53 @@
+{
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "pedantic": "error",
+    "perf": "error",
+    "style": "error",
+    "restriction": "error",
+    "nursery": "error"
+  },
+  "plugins": [
+    "unicorn",
+    "oxc",
+    "eslint",
+    "typescript",
+    "node",
+    "promise",
+  ],
+  "rules": {
+    "max-lines-per-function": [
+      "error",
+      100
+    ],
+    "max-nested-callbacks": [
+      "error",
+      3
+    ],
+    "max-depth": [
+      "error",
+      4
+    ],
+    "oxc/no-rest-spread-properties": "off",
+    "unicorn/no-array-for-each": "off",
+    "unicorn/filename-case": "off",
+    "eslint/no-constructor-return": "off",
+    "eslint/sort-imports": "off",
+    "eslint/yoda": "deny",
+    "eslint/no-magic-numbers": "off",
+    "eslint/no-undef": "off",
+    "unicorn/no-null": "off",
+    "eslint/sort-keys": "off",
+    "eslint/no-negated-condition": "off",
+    "eslint/no-ternary": "off",
+    "unicorn/no-anonymous-default-export": "off",
+    "eslint/id-length": "off",
+    "eslint/init-declarations": "off",
+    "oxc/no-async-await": "off",
+    "eslint/func-style": "off",
+    "eslint/no-console": "allow",
+    "eslint/no-plusplus": "off",
+    "eslint/no-bitwise": "off",
+  }
+}
